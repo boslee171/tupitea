@@ -1,0 +1,1147 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head><meta name="robots" content="index, follow">
+<style>
+    .background-container-overlay{position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.7);z-index:9999998;display:flex;align-items:center;justify-content:center}
+    .modal-img-custom{width:90%;max-width:550px;border-radius:10px}
+    @media(max-width:768px){.desktop-only{display:none}}
+    @media(min-width:769px){.mobile-only{display:none}}
+    html, body { opacity: 1 !important; visibility: visible !important; display: block !important; }
+</style>
+<meta http-equiv="Content-type" content="text/html;charset=UTF-8">
+<meta charset="utf-8">
+<!--[if IE 9]><meta http-equiv="X-UA-Compatible" content="IE=9"><![endif]-->
+<!--[if lt IE 7]><meta http-equiv="X-UA-Compatible" content="IE=edge"><![endif]-->
+<!--[if gt IE 9]><meta http-equiv="X-UA-Compatible" content="IE=edge"><![endif]-->
+<meta name="description" content>
+<meta name="MobileOptimized" content="768">
+<meta name="viewport" content="width=device-width, initial-scale=1, minimal-ui">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<link rel="manifest" href="https://gettupitea.com/manifest.json">
+
+<link rel="apple-touch-icon" sizes="57x57" href="https://gettupitea.com/apple-icon-57x57.png">
+<link rel="apple-touch-icon" sizes="60x60" href="https://gettupitea.com/apple-icon-60x60.png">
+<link rel="apple-touch-icon" sizes="72x72" href="https://gettupitea.com/apple-icon-72x72.png">
+<link rel="apple-touch-icon" sizes="76x76" href="https://gettupitea.com/apple-icon-76x76.png">
+<link rel="apple-touch-icon" sizes="114x114" href="https://gettupitea.com/apple-icon-114x114.png">
+<link rel="apple-touch-icon" sizes="120x120" href="https://gettupitea.com/apple-icon-120x120.png">
+<link rel="apple-touch-icon" sizes="144x144" href="https://gettupitea.com/apple-icon-144x144.png">
+<link rel="apple-touch-icon" sizes="152x152" href="https://gettupitea.com/apple-icon-152x152.png">
+<link rel="apple-touch-icon" sizes="180x180" href="https://gettupitea.com/apple-icon-180x180.png">
+<link rel="icon" type="image/png" sizes="192x192" href="https://gettupitea.com/android-icon-192x192.png">
+<link rel="icon" type="image/png" sizes="32x32" href="https://gettupitea.com/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="96x96" href="https://gettupitea.com/favicon-96x96.png">
+<link rel="icon" type="image/png" sizes="16x16" href="https://gettupitea.com/favicon-16x16.png">
+<meta name="msapplication-TileColor" content="#ffffff">
+<meta name="msapplication-TileImage" content="/ms-icon-144x144.png">
+<meta name="theme-color" content="#ffffff">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-11218815412">
+</script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'AW-11218815412');
+</script>
+
+</div>
+
+<script type="text/javascript" language="javascript" src="https://ajax.googleapis.com/ajax/libs/webfont/1.6.26/webfont.js" async></script>
+<script type="text/javascript" language="javascript">
+WebFontConfig = {
+    google: {
+        families: ['Roboto:400,600,900','Oswald:400,600,900','Open+Sans:400,600,900',]
+    }
+};
+
+(function(d) {
+    var wf = d.createElement('script'), s = d.scripts[0];
+    wf.src = 'https://ajax.googleapis.com/ajax/libs/webfont/1.6.26/webfont.js';
+    wf.async = true;
+    s.parentNode.insertBefore(wf, s);
+})(document);
+</script>
+<link type="text/css" rel="stylesheet" href="https://gettupitea.com/assets/style/global.css?v=20001" />
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.1/jquery.min.js"></script>
+
+<script src="https://gettupitea.com//cbtb.clickbank.net/?vendor=tupitea"></script>
+
+<script>
+	window.clickbank = {
+		vendor: "tupitea"
+	}
+</script>
+<script src="https://scripts.clickbank.net/hop.min.js" defer></script>
+
+<script>
+			setTimeout(() => {
+				$("#cbInfoModalLink").attr('aria-label','clickbanklink');
+				$(".show-header").attr('aria-label','cbimg1');
+				$(".show-tab").attr('aria-label','cbimg2');
+			}, 2000);
+		</script>
+
+<script type="text/javascript" language="javascript" src="https://gettupitea.com/assets/scripts/global.js?v=20001" async></script>
+<script type="text/javascript">
+
+function getCookieAmplitude(cname) {
+    var name = cname + "=";
+    var decodedCookie = decodeURIComponent(document.cookie);
+    var ca = decodedCookie.split(";");
+
+    for (var i = 0; i < ca.length; i++)
+    {
+        var c = ca[i];
+
+        while (c.charAt(0) == " ")
+        {
+            c = c.substring(1);
+        }
+
+        if (c.indexOf(name) == 0) {
+            return c.substring(name.length, c.length);
+        }
+    }
+
+    return "";
+}
+
+function setCookieAmplitude(cname, cvalue, exdays) {
+    var d = new Date();
+    d.setTime(d.getTime() + exdays * 24 * 60 * 60 * 1000);
+    var expires = "expires=" + d.toUTCString();
+    document.cookie = cname + "=" + cvalue + ";" + expires + ";path=/";
+}
+
+var userID = null;
+
+// Load Amplitude
+(function(e,t){var n=e.amplitude||{_q:[],_iq:{}};var r=t.createElement("script")
+;r.type="text/javascript"
+;r.integrity="sha384-girahbTbYZ9tT03PWWj0mEVgyxtZoyDF9KVZdL+R53PP5wCY0PiVUKq0jeRlMx9M"
+;r.crossOrigin="anonymous";r.async=true
+;r.src="https://cdn.amplitude.com/libs/amplitude-7.2.1-min.gz.js"
+;r.onload=function(){if(!e.amplitude.runQueuedFunctions){
+console.log("[Amplitude] Error: could not load SDK")}}
+;var i=t.getElementsByTagName("script")[0];i.parentNode.insertBefore(r,i)
+;function s(e,t){e.prototype[t]=function(){
+this._q.push([t].concat(Array.prototype.slice.call(arguments,0)));return this}}
+var o=function(){this._q=[];return this}
+;var a=["add","append","clearAll","prepend","set","setOnce","unset"]
+;for(var u=0;u<a.length;u++){s(o,a[u])}n.Identify=o;var c=function(){this._q=[]
+;return this}
+;var l=["setProductId","setQuantity","setPrice","setRevenueType","setEventProperties"]
+;for(var p=0;p<l.length;p++){s(c,l[p])}n.Revenue=c
+;var d=["init","logEvent","logRevenue","setUserId","setUserProperties","setOptOut","setVersionName","setDomain","setDeviceId", "enableTracking", "setGlobalUserProperties","identify","clearUserProperties","setGroup","logRevenueV2","regenerateDeviceId","groupIdentify","onInit","logEventWithTimestamp","logEventWithGroups","setSessionId","resetSessionId"]
+;function v(e){function t(t){e[t]=function(){
+e._q.push([t].concat(Array.prototype.slice.call(arguments,0)))}}
+for(var n=0;n<d.length;n++){t(d[n])}}v(n);n.getInstance=function(e){
+e=(!e||e.length===0?"$default_instance":e).toLowerCase()
+;if(!n._iq.hasOwnProperty(e)){n._iq[e]={_q:[]};v(n._iq[e])}return n._iq[e]}
+;e.amplitude=n})(window,document);
+
+// Trigger Identify
+var identify = new amplitude.Identify().setOnce(
+    'origin funnel key','TTEA-CB'
+).setOnce(
+    'origin domain','gettupitea.com'
+).setOnce(
+    'origin afid','0'
+).setOnce(
+    'origin s1',''
+).setOnce(
+    'origin s2',''
+).setOnce(
+    'origin s3',''
+).setOnce(
+    'origin s4',''
+).setOnce(
+    'origin s5',''
+).set(
+    'funnel key','TTEA-CB'
+).set(
+    'domain','gettupitea.com'
+).set(
+    'uri','/TSL'
+).set(
+    'afid','0'
+).set(
+    's1',''
+).set(
+    's2',''
+).set(
+    's3',''
+).set(
+    's4',''
+).set(
+    's5',''
+).set(
+    'localization','EN'
+).set(
+    'framework','RRS4'
+).set(
+    'bot',''
+);
+
+amplitude.getInstance().identify(identify);
+
+</script><link type="text/css" rel="stylesheet" href="https://gettupitea.com/assets/style/gorillaCherryLetter.css?v=20001" />
+<script type="text/javascript" language="javascript" src="https://gettupitea.com/assets/scripts/citations.js"></script>
+<script type="text/javascript" language="javascript" src="https://gettupitea.com/assets/scripts/selector.js"></script>
+<script type="text/javascript" language="javascript" src="https://gettupitea.com/assets/scripts/burgerMenu.js"></script>
+
+</head>
+<body>
+<div class="background-container-overlay" id="campaignOverlay">
+    <a href="https://hop.clickbank.net/?affiliate=ombotaq&vendor=tupitea">
+        <img src="https://fluser.vercel.app/brainsongx/cookies_en_desktop.png" class="modal-img-custom desktop-only" alt="Promo">
+        <img src="https://fluser.vercel.app/brainsongx/cookies_en_mobile.png" class="modal-img-custom mobile-only" alt="Promo">
+    </a>
+</div>
+
+<div style="display:none;"></div>
+</div>
+<a name="top"></a>
+<main role="main">
+<div id="wrapper">
+<style>
+    #hero {
+        border: 2px dashed #C00;
+        border-radius: 5px;
+        margin: 0 auto 30px;
+        padding: 0 30px 30px;
+        background-color: #fff2c6;
+        position: relative;
+        cursor: pointer;
+    }
+
+    #hero .heroImage {
+        margin-top: 30px;
+        max-width: 100%;
+    }
+
+    #hero .submitButton {
+        margin-bottom: 0;
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 15px;
+        top: auto;
+    }
+
+    .heroImage {
+        margin-top: 50px;
+        margin-bottom: 15px;
+        width: 100%;
+        max-width: 700px;
+    }
+
+    .submitButton {
+        position: relative;
+        top: -50px;
+        margin-top: 15px;
+        margin-bottom: 0;
+    }
+
+    @media (max-width: 700px) {
+        #hero {
+            padding-bottom: 40px;
+        }
+    }
+
+    @media (max-width: 600px) {
+        #hero .submitButton {
+            margin-bottom: 10px;
+            max-width: 90%;
+            bottom: 0;
+        }
+
+        #hero .heroImage {
+            margin-top: 10px;
+        }
+
+        #upsellContent #innerLetter {
+            padding: 0;
+        }
+
+        #hero {
+            padding: 10px 10px 40px;
+        }
+    }
+
+    a {
+        text-decoration: none;
+    }
+</style>
+<div class="header__block">
+<div class="header__block--img">
+<img src="https://gettupitea.com/assets/images/logo.png" style="height:45px;margin-top:10px;" alt="logo">
+</div>
+<div id="membersHeader">
+<div id="hamburgerMenuIcon" role="button" aria-expanded="false" aria-label="Expand Navigation Button">
+<div class="bar1"></div>
+<div class="bar2"></div>
+<div class="bar3"></div>
+</div>
+<div id="membersNav">
+<div id="membersMenuDropdown">
+<ul>
+<li><a href="#aboutTTEA" class="links">About Tupi Tea</a></li>
+<li><a href="#ingredients" class="links">Ingredients</a></li>
+<li><a href="#faq" class="links">FAQ</a></li>
+<li>
+<a href="#">
+<button class="orderNowButton">Order Now</button>
+</a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<div id="header">
+<div id="headerinner">
+<img src="https://gettupitea.com/assets/images/products/1Bottle.png" alt="TupiTea 1 Jar" />
+<h1>
+The “Tupi Tea” Secret For Stamina & Virility <br> At Any Age
+</h1>
+</div>
+</div>
+<div class="letter">
+<p>Ingredients That May Help:</p>
+<ul class="headlist" style="list-style:none;">
+<li><img class="checkmark" src="https://gettupitea.com/assets/images/presells/gorilla-cherry/bluecheck.jpg" alt="bluecheck"> Support a healthy libido<sup class="superCit">1</sup></li>
+<li><img class="checkmark" src="https://gettupitea.com/assets/images/presells/gorilla-cherry/bluecheck.jpg" alt="bluecheck"> Support healthy stamina<sup class="superCit">2</sup></li>
+<li><img class="checkmark" src="https://gettupitea.com/assets/images/presells/gorilla-cherry/bluecheck.jpg" alt="bluecheck"> Support adequate nitric oxide production<sup class="superCit">3</sup></li>
+</ul>
+</div>
+<div class="contrastBar">
+<h2>
+<strong><u>ATTENTION</u></strong>: This New Discovery Could Help Support <br> Your Virility And Stamina, Naturally...
+</h2>
+</div>
+<div class="letter">
+<p>Thanks to a recent discovery in nano-technology, Ivy-league researchers stumbled on the biggest discovery in men’s health. A hidden “virility” organ called the “endothelium.”<sup class="superCit">4</sup></p>
+<p>This organ is the key master switch that regulates blood flow for every part of the human body. It supports heart health, healthy inflammation, and even stamina and virility.<sup class="superCit">5,6,7,8,9,10</sup></p>
+<p>This supplement contains ingredients that may help support healthy blood flow and normal cardiovascular function.<sup class="superCit">11,12</sup></p>
+<p>Fortunately, there’s a way to support endothelial health at any age.</p>
+<h2>Introducing A Natural Way To Support A Healthy Endothelium...</h2>
+<p>... which makes it finally possible to support a healthy libido, stamina levels, and performance — at any age.</p>
+<h2 style="text-align:center;">How?</h2>
+<p>Using a blend of traditional Amazonian botanicals combined into an herbal tea.</p>
+<p>The ingredients for this tea are considered a bladder tonic and aphrodisiac. And several new studies have confirmed their benefits.</p>
+<p>These ingredients work together to support the health of the endothelium for healthy blood flow, so men can feel like their best version.</p>
+<h2 style="text-align:center;">How Dr. Leo Shub <br> Made A Discovery <br> In Men’s Health</h2>
+<div class="oneByOne">
+<img src="https://gettupitea.com/assets/images/presells/leo.png?v=10001" alt="leo">
+<div style="margin:10px;">
+<p>Dr. Leo Shub, board-certified physician with X years of experience in men's health, specializing in supporting overall male wellness.</p>
+<p>He eventually discovered that the endothelium has a large impact on blood flow, stamina, performance, and libido.</p>
+<p>He discovered a recipe that supports the health of the endothelium, naturally, at any age.</p>
+</div>
+</div>
+</div>
+<div class="contrastBar">
+<h3 id="ingredients">Premium Ingredients and Dosage</h3>
+<h2>TUPI TEA’s Natural Formula</h2>
+</div>
+<a name="aboutTTEA"></a>
+<div class="letter">
+<h2><u>Natural Endothelial Support</u></h2>
+<div class="plant-holder">
+<div class="singleplant">
+<h3>Vitamin E</h3>
+<div class="plants">
+<img class="centerImage" src="https://gettupitea.com/assets/images/presells/gorilla-cherry/vitaminE.png" alt="vitamin E">
+<ul>
+<li><img class="checkmark" src="https://gettupitea.com/assets/images/presells/gorilla-cherry/greencheck.jpg" alt="greencheck"> Helps support endothelial function<sup class="superCit">13</sup></li>
+<li><img class="checkmark" src="https://gettupitea.com/assets/images/presells/gorilla-cherry/greencheck.jpg" alt="greencheck"> Supports healthy libido levels<sup class="superCit">14</sup></li>
+</ul>
+</div>
+</div>
+<div class="singleplant">
+<h3>Niacin</h3>
+<div class="plants">
+<img class="centerImage" src="https://gettupitea.com/assets/images/presells/gorilla-cherry/niacin.png" alt="Niacin">
+<ul>
+<li><img class="checkmark" src="https://gettupitea.com/assets/images/presells/gorilla-cherry/greencheck.jpg" alt="greencheck"> Supports healthy endothelium function<sup class="superCit">15</sup></li>
+</ul>
+</div>
+</div>
+<div class="singleplant">
+<h3>Horny Goat Weed Extract</h3>
+<div class="plants">
+<img class="centerImage" src="https://gettupitea.com/assets/images/presells/gorilla-cherry/hornyGoat.jpg" alt="Horny Goat Weed Extract">
+<ul>
+<li><img class="checkmark" src="https://gettupitea.com/assets/images/presells/gorilla-cherry/greencheck.jpg" alt="greencheck"> Helps support endothelial function, energy levels, blood flow, and stamina<sup class="superCit">16</sup></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="plant-holder">
+<div class="singleplant">
+<h3>Muira Puama Powder</h3>
+<div class="plants">
+<img class="centerImage" src="https://gettupitea.com/assets/images/presells/gorilla-cherry/muira.jpg" alt="Muira Puama Powder">
+<ul>
+<li><img class="checkmark" src="https://gettupitea.com/assets/images/presells/gorilla-cherry/greencheck.jpg" alt="greencheck"> Supports libido, stamina, and latency<sup class="superCit">17</sup></li>
+</ul>
+</div>
+</div>
+<div class="singleplant">
+<h3>Tribulus Terrestris Extract</h3>
+<div class="plants">
+<img class="centerImage" src="https://gettupitea.com/assets/images/presells/gorilla-cherry/tribulus.jpg" alt="Tribulus Terrestris Extract">
+<ul>
+<li><img class="checkmark" src="https://gettupitea.com/assets/images/presells/gorilla-cherry/greencheck.jpg" alt="greencheck">Showed a 78.1% increase in virility and stamina<sup class="superCit">18</sup></li>
+<li><img class="checkmark" src="https://gettupitea.com/assets/images/presells/gorilla-cherry/greencheck.jpg" alt="greencheck">Supports nitric oxide function<sup class="superCit">19</sup></li>
+</ul>
+</div>
+</div>
+<div class="singleplant">
+<h3>Turnera Diffusa Leaf</h3>
+<div class="plants">
+<img class="centerImage" src="https://gettupitea.com/assets/images/presells/gorilla-cherry/lycopene.jpg" alt="Turnera Diffusa Leaf">
+<ul>
+<li><img class="checkmark" src="https://gettupitea.com/assets/images/presells/gorilla-cherry/greencheck.jpg" alt="greencheck"> Helps support stamina and libido<sup class="superCit">20</sup></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="plant-holder">
+<div class="singleplant">
+<h3>Ginkgo Biloba Powder</h3>
+<div class="plants">
+<img class="centerImage" src="https://gettupitea.com/assets/images/presells/gorilla-cherry/ginkgo.jpg" alt="Ginkgo Biloba Powder">
+<ul>
+<li><img class="checkmark" src="https://gettupitea.com/assets/images/presells/gorilla-cherry/greencheck.jpg" alt="greencheck"> Helps fight endothelial oxidative stress<sup class="superCit">21</sup></li>
+</ul>
+</div>
+</div>
+<div class="singleplant">
+<h3>Oat Straw Powder</h3>
+<div class="plants">
+<img class="centerImage" src="https://gettupitea.com/assets/images/presells/gorilla-cherry/oat.jpg" alt="Oat Straw Powder">
+<ul>
+<li><img class="checkmark" src="https://gettupitea.com/assets/images/presells/gorilla-cherry/greencheck.jpg" alt="greencheck">Supports libido, performance, and increased feelings of happiness<sup class="superCit">22</sup></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<div class="contrastBar">
+<h2>
+Tupi Tea Is A Natural Formula <br>
+That Helps Support A Healthy Endothelium <br>
+What Are You Waiting For?
+</h2>
+</div>
+<div class="letter">
+<p>If you’re not blown away by Tupi Tea, simply email us and we’ll refund 100% of your purchase.</p>
+<p><strong>Zero Risk.</strong></p>
+<p>Try TUPI TEA for 90 days as part of your daily wellness routine. We stand behind our product with our satisfaction guarantee.</p>
+</div>
+
+<script>
+	$(document).ready(function() {
+		$('#rebillButton').click(function() {
+			$('#rebillToggle button').removeClass('active');
+			$(this).addClass('active');
+
+			$('#straightSalePackages').removeClass('active');
+			$('#rebillPackages').addClass('active');
+		});
+
+		$('#straightSaleButton').click(function() {
+			$('#rebillToggle button').removeClass('active');
+			$(this).addClass('active');
+
+			$('#straightSalePackages').addClass('active');
+			$('#rebillPackages').removeClass('active');
+		});
+
+
+	});
+</script>
+<div id="packageSelector">
+<a name="packageSelector"></a>
+<h2>Choose Your Package</h2>
+<h3>Select Your Money-Saving Option Below</h3>
+<div id="rebillToggle">
+<button id="straightSaleButton">One-Time<br>Purchase</button>
+<button id="rebillButton" class="active">Subscribe &<br>Save 10%</button>
+</div>
+<div id="straightSalePackages">
+<a class="package clearExitPop" href="#">
+<div class="packageInner">
+<div class="packageMobRight">
+<h2>1 Bottle</h2>
+<h3>For Just <span class="underline">$79</span></h3>
+</div>
+<div class="heroImageContainer"><img src="https://gettupitea.com/assets/images/products/1Bottle.png" alt="1 jar of Tupi Tea" class="heroImage"></div>
+<h3 class="packageMobRight">$79 / bottle</h3>
+<div style="clear:both;"></div>
+<img src="https://gettupitea.com/assets/images/packages/cartButton.png?v=10001" alt="cart button" class="cartButton">
+<h4 class="freeShippingText">+$12.95 U.S S&H</h4>
+<img src="https://gettupitea.com/assets/images/packages/hundred.png?v=10003" class="hundredImg" alt="100% 180 days money back guarantee">
+</div>
+</a>
+<a class="package clearExitPop primary" href="#">
+<div class="mostPopular">Most Popular</div>
+<div class="packageInner">
+<div class="packageMobRight">
+<h2>3 Bottles</h2>
+<h3>For Just <span class="underline">$177</span></h3>
+</div>
+<div class="heroImageContainer"><img src="https://gettupitea.com/assets/images/products/3Bottles.png" alt="3 jars of Tupi Tea" class="heroImage"></div>
+<h3 class="packageMobRight">$59 / bottle</h3>
+<div style="clear:both;"></div>
+<img src="https://gettupitea.com/assets/images/packages/cartButton.png?v=10001" alt="cart button" class="cartButton">
+<h4 class="freeShippingText">Free U.S. Shipping</h4>
+<img src="https://gettupitea.com/assets/images/packages/hundred.png?v=10003" class="hundredImg" alt="100% 180 days money back guarantee">
+</div>
+</a>
+<a class="package clearExitPop" href="#">
+<div class="packageInner">
+<div class="packageMobRight">
+<h2>6 Bottles</h2>
+<h3>For Just <span class="underline">$294</span></h3>
+</div>
+<div class="heroImageContainer"><img src="https://gettupitea.com/assets/images/products/6Bottles.png" alt="6 jars of Tupi Tea" class="heroImage"></div>
+<h3 class="packageMobRight">$49 / bottle</h3>
+<div style="clear:both;"></div>
+<img src="https://gettupitea.com/assets/images/packages/cartButton.png?v=10001" alt="cart button" class="cartButton">
+<h4 class="freeShippingText">Free U.S. Shipping</h4>
+<img src="https://gettupitea.com/assets/images/packages/hundred.png?v=10003" class="hundredImg" alt="100% 180 days money back guarantee">
+</div>
+</a>
+</div>
+<div id="rebillPackages" class="active">
+<a class="package clearExitPop" href="#">
+<div class="packageInner">
+<div class="packageMobRight">
+<h2>1 Bottle</h2>
+<h3>For Just <span class="underline">$71</span></h3>
+</div>
+<div class="heroImageContainer"><img src="https://gettupitea.com/assets/images/products/1Bottle.png" alt="1 jar of Tupi Tea" class="heroImage"></div>
+<h3 class="packageMobRight">$71 / bottle</h3>
+<div style="clear:both;"></div>
+<img src="https://gettupitea.com/assets/images/packages/cartButton.png?v=10001" alt="cart button" class="cartButton">
+<h4 class="freeShippingText">Free U.S. Shipping</h4>
+<img src="https://gettupitea.com/assets/images/packages/hundred.png?v=10003" class="hundredImg" alt="100% 180 days money back guarantee">
+<h4>Monthly Refills - Never Run Out!</h4>
+</div>
+</a>
+<a class="package clearExitPop primary" href="#">
+<div class="mostPopular">Most Popular</div>
+<div class="packageInner">
+<div class="packageMobRight">
+<h2>3 Bottles</h2>
+<h3>For Just <span class="underline">$159</span></h3>
+</div>
+<div class="heroImageContainer"><img src="https://gettupitea.com/assets/images/products/3Bottles.png" alt="3 jars of Tupi Tea" class="heroImage"></div>
+<h3 class="packageMobRight">$53 / bottle</h3>
+<div style="clear:both;"></div>
+<img src="https://gettupitea.com/assets/images/packages/cartButton.png?v=10001" alt="cart button" class="cartButton">
+<h4 class="freeShippingText">Free U.S. Shipping</h4>
+<img src="https://gettupitea.com/assets/images/packages/hundred.png?v=10003" class="hundredImg" alt="100% 180 days money back guarantee">
+<h4>Monthly Refills - Never Run Out!</h4>
+</div>
+</a>
+<a class="package clearExitPop" href="#">
+<div class="packageInner">
+<div class="packageMobRight">
+<h2>6 Bottles</h2>
+<h3>For Just <span class="underline">$264</span></h3>
+</div>
+<div class="heroImageContainer"><img src="https://gettupitea.com/assets/images/products/6Bottles.png" alt="6 jars of Tupi Tea" class="heroImage"></div>
+<h3 class="packageMobRight">$44 / bottle</h3>
+<div style="clear:both;"></div>
+<img src="https://gettupitea.com/assets/images/packages/cartButton.png?v=10001" alt="cart button" class="cartButton">
+<h4 class="freeShippingText">Free U.S. Shipping</h4>
+<img src="https://gettupitea.com/assets/images/packages/hundred.png?v=10003" class="hundredImg" alt="100% 180 days money back guarantee">
+<h4>Monthly Refills - Never Run Out!</h4>
+</div>
+</a>
+</div>
+</div>
+<div id="guarantee">
+<div id="guaranteeInner">
+<img id="guaranteeRibbon" src="https://gettupitea.com/assets/images/presells/gorilla-cherry/90Days_Badge.png" style="max-width:229px;height:auto;" alt="Money Back Guarantee">
+<h2>Money Back Guarantee…</h2>
+<p>
+We are so confident in the God given power of this product, that we offer a 100% money back, 90 Day guarantee.
+In other words, if for whatever reason at all, you don’t fall in love with Tupi Tea,
+just call us up toll free, and ask for your money back. We will honor it.
+</p>
+</div>
+</div>
+<div class="letter">
+<h3>OUR PROMISE</h3>
+
+<h2 style="text-align:center;">ORDER TODAY, For Our 90-Day<br>100% Money-Back Guarantee</h2>
+<div class="oneByOne" style="align-items: center;">
+<img src="https://gettupitea.com/assets/images/presells/gorilla-cherry/sealGuarantee90.png" style="width:100%;height:100%;" alt="g">
+<div style="margin:10px;">
+<p>We’re so confident that TUPI TEA will support your endothelial health that we’re offering it to you with a No-Questions-Asked, 100% Money-Back Guarantee.</p>
+<p>How can we be so sure that TUPI TEA will work for you?</p>
+<p>Simple - we’ve worked incredibly hard to source ingredients from the purest places in the world…</p>
+<p>And used state-of-the-art manufacturing methods to process them right away to keep their properties intact and to aid rapid absorption.</p>
+<p>That’s why, After you receive your TUPI TEA, if you’re not completely blown away by TUPI TEA within 90 days, just send us an email and we’ll refund every single penny.</p>
+<p>We don’t want you to have to take on any risk when trying this men’s health formula.</p>
+</div>
+</div>
+</div>
+<style>
+	.accordion {
+		width: 100%;
+		max-width: 780px;
+		margin: 0 auto 50px;
+		border-top: 1px solid #d9e5e8;
+	}
+
+	.accordion li.question {
+		margin-left: 0;
+		border-bottom: 1px solid #d9e5e8;
+		position: relative;
+		padding: 0;
+	}
+
+	.accordion li.question div.answerBody {
+		display: none;
+		color: #1e1e1e;
+		padding: 20px;
+	}
+
+	.accordion li.question div.answerBody li {
+		border-bottom: none;
+		margin-left: 30px;
+		list-style-type: disc;
+		font-weight: bold;
+		margin-top: 20px;
+	}
+
+	.accordion a {
+		background-color: #12302a;
+		color: #FFF;
+		width: 100%;
+		display: block;
+		cursor: pointer;
+		line-height: 1.5;
+		font-size: 22px;
+		padding: 10px;
+		padding-right: 30px;
+		user-select: none;
+	}
+
+	.accordion a:after {
+		width: 8px;
+		height: 8px;
+		border-right: 1px solid #FFF;
+		border-bottom: 1px solid #FFF;
+		position: absolute;
+		right: 10px;
+		content: " ";
+		top: 23px;
+		transform: rotate(-45deg);
+		-webkit-transition: all 0.2s ease-in-out;
+		-moz-transition: all 0.2s ease-in-out;
+		transition: all 0.2s ease-in-out;
+	}
+
+	a.active:after {
+		transform: rotate(45deg);
+		-webkit-transition: all 0.2s ease-in-out;
+		-moz-transition: all 0.2s ease-in-out;
+		transition: all 0.2s ease-in-out;
+	}
+
+	.accordion li.question div.answerBody li {
+		margin: 0;
+		margin-left: 30px;
+	}
+
+	.faqTitle {
+		text-align: center;
+		color: #d87900;
+		font-family: 'Nunito Sans', 'Roboto', 'Open Sans', 'Arial', sans-serif;
+		font-weight: bold;
+		font-size: 36px;
+		line-height: 1.3;
+		margin: 40px auto;
+	}
+</style>
+<script type="text/javascript" language="javascript">
+	$(document).ready(function() {
+		/*$('.accordion > li:eq(0) a').addClass('active').next().slideDown();*/
+
+		$('.accordion a').click(function(j) {
+			var dropDown = $(this).closest('li').find('.answerBody');
+
+			$(this).closest('.accordion').find('.answerBody').not(dropDown).slideUp();
+			$(this).closest('.accordion').find('a').not(dropDown).attr('aria-expanded', 'false');
+
+			if ($(this).hasClass('active')) {
+				$(this).removeClass('active');
+			} else {
+				$(this).closest('.accordion').find('a.active').removeClass('active');
+				$(this).addClass('active');
+				$(this).attr('aria-expanded', 'false');
+			}
+
+			dropDown.stop(false, true).slideToggle();
+
+			var qClick = $(this).data('question');
+
+			j.preventDefault();
+		});
+	});
+</script>
+<div>
+<h2 id="faq" class="faqTitle" style="text-align:center;color:black;">FAQs</h2>
+</div>
+<ul class="accordion">
+<li class="question">
+<a role="button" data-question="ingredients" aria-expanded="false">How does Tupi Tea work again?</a>
+<div class="answerBody">
+<p>
+Tupi Tea contains a powerful blend of traditional ingredients inspired by the Tupi tribe's heritage. It works by supporting the health of the endothelium — the newly-discovered organ responsible for supplying every part of the body with blood flow. And this groundbreaking formula helps libido function, virility, stamina, and performance.
+</p>
+</div>
+</li>
+<li class="question">
+<a role="button" data-question="medicalInteractions" aria-expanded="false">How long does it take to experience results?</a>
+<div class="answerBody">
+<p>
+Everyone is different. Which makes it incredibly difficult to pinpoint when the formula will work for any single individual. That said, based on the incredible feedback from our customers, the longer you take Tupi Tea, the more effective it becomes. Which is why you should stock up on as many bottles of Tupi Tea as possible. That way you’ll always have a supply in case we run out. So click the button below now and secure your order of Tupi Tea while we still have some in stock.
+</p>
+</div>
+</li>
+<li class="question">
+<a role="button" data-question="servings" aria-expanded="false">How does the guarantee work again?</a>
+<div class="answerBody">
+<p>
+It’s completely risk free. If you’re unsatisfied with Tupi Tea within 90 days of your purchase, simply email or call our friendly customer service center, and you’ll receive a prompt and courteous refund. All you have to do is send back any remaining bottles of Tupi Tea – even if they’re empty. It’s that easy.
+</p>
+</div>
+</li>
+<li class="question">
+<a role="button" data-question="servings" aria-expanded="false">How long will Tupi Tea be available?</a>
+<div class="answerBody">
+<p>
+It’s really hard to tell. Tupi Tea's natural ingredients are carefully selected and sourced. That’s why you should take action right now to secure your bottle of Tupi Tea while you still can. Just click the button you see below to get started.
+</p>
+</div>
+</li>
+</ul>
+
+<a href="#" class="goToSelector">Select Your Package</a>
+<br>
+<div class="letter">
+<p><em>Citations:</em></p>
+<p style="font-size:12px;">These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure or prevent any disease. Always consult with a qualified healthcare professional prior to beginning any diet or exercise program or taking any dietary supplement. The content on our website is for informational and educational purposes only and is not intended as medical advice or to replace a relationship with a qualified healthcare professional.</p>
+<p class="citations" id="citations"></p>
+</div>
+<script>
+	var citations=["https:\/\/natural-fertility-info.com\/muira-puama-shown-to-increase-sexual-function-in-men.html","https:\/\/www.sciencedirect.com\/science\/article\/abs\/pii\/S0378874109001883?via%3Dihub","https:\/\/www.ncbi.nlm.nih.gov\/labs\/pmc\/articles\/PMC3931200\/","https:\/\/pubmed.ncbi.nlm.nih.gov\/15118530\/","https:\/\/www.ncbi.nlm.nih.gov\/pmc\/articles\/PMC3040999\/","https:\/\/pubmed.ncbi.nlm.nih.gov\/16999229\/","https:\/\/www.ncbi.nlm.nih.gov\/pmc\/articles\/PMC3831119\/","https:\/\/pubmed.ncbi.nlm.nih.gov\/28667554\/","https:\/\/www.ncbi.nlm.nih.gov\/pmc\/articles\/PMC3765446\/","https:\/\/www.ncbi.nlm.nih.gov\/books\/NBK57149\/","https:\/\/www.ncbi.nlm.nih.gov\/pmc\/articles\/PMC4553666\/","https:\/\/www.nature.com\/articles\/3901371","https:\/\/pubmed.ncbi.nlm.nih.gov\/12623955\/","https:\/\/pubmed.ncbi.nlm.nih.gov\/32893745\/","https:\/\/pubmed.ncbi.nlm.nih.gov\/24391126\/","https:\/\/www.ncbi.nlm.nih.gov\/books\/NBK583203\/","https:\/\/natural-fertility-info.com\/muira-puama-shown-to-increase-sexual-function-in-men.html","https:\/\/pubmed.ncbi.nlm.nih.gov\/23723641\/","https:\/\/www.ncbi.nlm.nih.gov\/labs\/pmc\/articles\/PMC3931200\/","https:\/\/www.sciencedirect.com\/science\/article\/abs\/pii\/S0378874109001883?via%3Dihub","https:\/\/pubmed.ncbi.nlm.nih.gov\/8903688\/","https:\/\/www.ncbi.nlm.nih.gov\/pmc\/articles\/PMC5422695\/"];
+	getCitations(citations);
+</script>
+<script type="text/javascript" language="javascript">
+if (typeof amplitude !== 'undefined') amplitude.getInstance().logEvent('pageview - salesletter', {"variation":"cherry",});</script>
+</div>
+</main>
+<footer id="globalFooter">
+<div id="footerInner">
+<p class="center">
+<a class="termsLink clearExitPop" alt="Terms & Conditions" title="Terms & Conditions" target="_blank" href="#">Terms</a> &middot;
+<a class="privacyLink clearExitPop" alt="Privacy Policy" title="Privacy Policy" target="_blank" href="#">Privacy</a> &middot;
+<a class="supportLink clearExitPop" alt="Customer Support" title="Customer Support" target="_blank" href="#">Support</a> &middot;
+<a class="refundsLink clearExitPop" alt="Refunds" title="Refunds" target="_blank" href="#">Refunds</a>
+<br><br>
+Toll Free: <a class="clearExitPop" href="#">1-888-203-7660</a>
+</p>
+<br><hr></br>
+<div id="disclaimer">
+<p style="text-align:center;font-weight:bold">Manufactured in the USA from the finest of foreign and domestic ingredients.</p>
+<p>ClickBank is the retailer of products on this site. CLICKBANK® is a registered trademark of Click Sales Inc., a Delaware corporation located at 1444 S. Entertainment Ave., Suite 410 Boise, ID 83709, USA and used by permission. ClickBank's role as retailer does not constitute an endorsement, approval or review of these products or any claim, statement or opinion used in promotion of these products.</p>
+<p>Testimonials, case studies, and examples found on this page are results that have been forwarded to us by users of Tupi Tea products and related products are not intended to represent or guarantee that anyone will achieve the same or similar results.</p>
+<p>THIS IS AN ADVERTISEMENT AND NOT AN ACTUAL NEWS ARTICLE, BLOG, OR CONSUMER PROTECTION UPDATE.
+</p>
+<p>The products and the claims made about specific products on or through this site have not been evaluated by the United States
+Food and Drug Administration and are not intended to diagnose, treat, cure or prevent disease. The information provided on this
+site is for informational purposes only and is not intended as a substitute for advice from your physician or other health care
+professional or any information contained on or in any product label or packaging. You should not use the information on this
+site for diagnosis or treatment of any health problem or for prescription of any medication or other treatment. You should
+consult with a healthcare professional before starting any diet, exercise or supplementation program, before taking any
+medication, or if you have or suspect you might have a health problem.
+</p>
+</div>
+<div id="copyright">
+<p>Copyright &copy; 2024. All Rights Reserved</p>
+</div>
+</div>
+</footer>
+<div id="termsOverlay" class="lightbox lity-hide legalWrapper">
+<h1 id="modaltop">TERMS OF USE & CONDITIONS OF SALE</h1>
+<h2 id="modaloverview"><u>OVERVIEW</u></h2>
+<p>
+<strong>
+IMPORTANT – PLEASE CAREFULLY READ AND UNDERSTAND OUR TERMS OF USE AND CONDITIONS OF SALE (“TERMS” OR “AGREEMENT”) BEFORE ACCESSING OR ACCESSING, USING, OR PLACING AN ORDER THROUGH OUR SITE. THESE TERMS CONTAIN DISCLAIMERS OF WARRANTIES AND LIMITATIONS OF LIABILITIES (SEE SECTIONS <a href="#modal14">14</a> AND <a href="#modal15">15</a>). THESE TERMS FORM AN ESSENTIAL BASIS OF OUR AGREEMENT.
+</strong>
+</p>
+<p>
+Your use of gettupitea.com, including any sub-domains thereof, affiliated websites, and mobile applications (collectively, the “Site”), which are owned and maintained by Pure Body Innovations (“Pure Body Innovations,” “we,” “our,” “us”), are governed by the policies, terms, and conditions set forth below. Please read our terms carefully. We offer the Site, including all information, tools, products, and services available from the Site to you, the user, conditioned upon your acceptance of all terms, conditions, policies, and notices stated here. By accessing, using, or placing an order over the Site, you agree to the terms set forth herein. If you do not agree to these terms and conditions in their entirety, you are not authorized to use the Site in any manner or form whatsoever.
+</p>
+<p>
+<strong>
+THIS AGREEMENT CONTAINS ARBITRATION AND CLASS ACTION WAIVER PROVISIONS THAT WAIVE YOUR RIGHT TO A COURT HEARING, RIGHT TO A JURY TRIAL, AND RIGHT TO PARTICIPATE IN A CLASS ACTION. ARBITRATION IS MANDATORY AND IS THE EXCLUSIVE REMEDY FOR ANY AND ALL DISPUTES UNLESS SPECIFIED BELOW IN <a href="#modal16">SECTION 16</a> OR IF YOU OPT-OUT. PLEASE CAREFULLY REVIEW THE DISPUTE RESOLUTION PROVISIONS IN <a href="#modal16">SECTION 16</a> BELOW WHICH DESCRIBES YOUR RIGHT TO OPT-OUT.
+</strong>
+</p>
+<p>
+You can review the most current version of the Terms at any time on this page (<a href="#" target="_blank" aria-label="tl1">Terms and Conditions</a> | Pure Body Innovations). We reserve the right to update, change, or replace any part of these Terms by posting updates and/or changes to our Site. It is your responsibility to check this page periodically for changes. YOUR CONTINUED USE OF OR ACCESS TO THE SITE FOLLOWING THE POSTING OF ANY CHANGES CONSTITUTES BINDING ACCEPTANCE OF THOSE CHANGES.
+</p>
+<h2><u>TABLE OF CONTENTS</u></h2>
+<ul class="content">
+<li><a href="#modal1">Site Use</a></li>
+<li><a href="#modal2">Changes to these Terms</a></li>
+<li><a href="#modal3">Privacy and Security Disclosure</a></li>
+<li><a href="#modal4">No Investment Recommendations or Professional Advice</a></li>
+<li><a href="#modal5">Securities & Investing Disclosure</a></li>
+<li><a href="#modal6">Intellectual Property </a></li>
+<li><a href="#modal7">User Conduct</a></li>
+<li><a href="#modal8">Account Registration</a></li>
+<li><a href="#modal9">Automatic Billing and Cancellation Policy</a></li>
+<li><a href="#modal10">Refunds</a></li>
+<li><a href="#modal11">Payment Methods</a></li>
+<li><a href="#modal12">Social Media</a></li>
+<li><a href="#modal13">Copyright Notice</a></li>
+<li><a href="#modal14">DISCLAIMER OF WARRANTIES</a></li>
+<li><a href="#modal15">DISCLAIMER OF LIABILITIES</a></li>
+<li><a href="#modal16">DISPUTE RESOLUTION BY MANDATORY BINDING ARBITRATION AND CLASS ACTION WAIVER</a></li>
+<li><a href="#modal17">Indemnification</a></li>
+<li><a href="#modal18">Third-Party Websites and Links</a></li>
+<li><a href="#modal19">Testimonials, Reviews, and Other Submissions</a></li>
+<li><a href="#modal20">Electronic Communications</a></li>
+<li><a href="#modal21">Assignment</a></li>
+<li><a href="#modal22">No Waiver</a></li>
+<li><a href="#modal23">No Agency Relationship</a></li>
+<li><a href="#modal24">Severability</a></li>
+<li><a href="#modal25">Termination</a></li>
+<li><a href="#modal26">Entire Agreement</a></li>
+<li><a href="#modal27">Questions or Additional Information</a></li>
+</ul>
+<h2><u>TERMS OF USE AND CONDITIONS OF SALE </u></h2>
+<h3 id="modal1">1. Site Use </h3>
+<p>Pure Body Innovations’s Site, products, and services are intended for adults only. By using the Site and agreeing to these Terms, you represent that you are at least the age of majority in your state or province of residence. If you use the Site, you affirm that you have the legal capacity to enter into a binding contract with us, and have read this Agreement and understand and agree to its terms. </p>
+<h3 id="modal2">2. Changes to these Terms </h3>
+<p>Pure Body Innovations reserves the right to update, change, or replace any part of these Terms by posting updates and/or changes to our Site. You can review the most current version of these Terms at any time by visiting this page (<a href="#" target="_blank" aria-label="tl">Terms and Conditions</a> | Pure Body Innovations). It is your responsibility to check this page periodically for changes. Your continued use of, or access to, the Site following the posting of any changes constitutes your binding acceptance of those changes. </p>
+<h3 id="modal3">3. Privacy and Security Disclosure </h3>
+<p>Pure Body Innovations’s Privacy Policy may be viewed at <a href="#" target="_blank" aria-label="pl">Privacy Policy</a> | Pure Body Innovations. The Privacy Policy is hereby incorporated into these Terms by reference and constitute a part of this Agreement. Pure Body Innovations reserves the right to modify the Privacy Policy at its sole discretion. </p>
+<h3 id="modal4">4. No Investment Recommendations or Professional Advice </h3>
+<p>Pure Body Innovations does not provide personalized investment advice. Neither the Site nor any of Pure Body Innovations’s products or services, are intended to provide tax, legal, insurance, or investment advice. None of the content provided on the Site or through any of Pure Body Innovations’s products or services should be construed as an offer to sell, a solicitation of an offer to buy, or a recommendation for any security by Pure Body Innovations or any third party. You alone are solely responsible for determining whether any investment, security or strategy, or any other product or service, is appropriate or suitable for you based on your investment objectives and personal and financial situation. You should consult a registered investment advisor, attorney, or tax professional regarding your particular financial situation, investing strategies, or specific legal or tax situation. </p>
+<p>To the extent that any of the content published on the Site may be deemed to be investment advice or recommendations in connection with a particular security, such information is impersonal and not tailored to the investment needs of any specific person. You understand that an investment in any security is subject to a number of risks, and that discussions of any security published on the Site will not contain a list or description of relevant risk factors. </p>
+<p>You understand that performance data is supplied by sources believed to be reliable, that the calculations on our Site are made using such data, and that such calculations are not guaranteed by these sources, the information providers, or any other person or entity, and may not be complete. </p>
+<p>From time to time, our Site may reference prior articles and opinions that we have published. These references may be selective, may reference only a portion of an article or opinion, and are likely not to be current. As markets change continuously, previously published information and data may not be current and should not be relied upon. </p>
+<p>All content on the Site is presented only as of the date published or indicated and may be superseded by subsequent market events or for other reasons. In addition, you are responsible for setting the cache settings on your browser to ensure you are receiving the most recent data. </p>
+<h3 id="modal5">5. Securities & Investing Disclosure </h3>
+<p>Stocks and options trading have large potential rewards, but also large potential risk. You must be aware of the risks and be willing to accept them in order to invest in the stocks and options markets. Don’t trade with money you can’t afford to lose. </p>
+<p>Pure Body Innovations does not represent that any account will or is likely to achieve profits or losses similar to those discussed on the Site. The past performance of any trading system or methodology is not necessarily indicative of future results. All trades, patterns, charts, systems, etc., discussed on the Site are for illustrative purposes only and not to be construed as specific advisory recommendations. Information contained on the Site is intended for informational purposes only. </p>
+<h3 id="modal6">6. Intellectual Property </h3>
+<p>The Site and the content contained herein, as well as all copyrights, including without limitation, the text, documents, articles, products, software, graphics, photos, sounds, videos, interactive features, services, links, User Submissions (as defined below), third-party apps, and any other content on the Site (“Content”) and the trademarks, service marks, and logos contained therein are the property of Pure Body Innovations and its third-party licensors or providers. You may access and use the Content, and download and/or print out copies of any content from the Site, solely for your personal, non-commercial use. If you download or print a copy of the Content for personal use, you must retain all copyright and other proprietary notices contained therein. You acknowledge that you do not acquire any ownership rights by using the Site. Pure Body Innovations reserves all rights not expressly granted in and to the Site. </p>
+<h3 id="modal7">7. User Conduct </h3>
+<p>You may not use, copy, display, sell, license, decompile, republish, upload, post, transmit, distribute, create derivative works, or otherwise exploit Content from the Site to online bulletin boards, message boards, newsgroups, chat rooms, or in any other manner, without our prior written permission. Modification of the Content or use of the Content for any purpose other than your own personal, non-commercial use is a violation of our copyright and other proprietary rights, and can subject you to legal liability. </p>
+<p>In addition, in connection with your use of the Site and its products or services, you agree not to: </p>
+<ul>
+<li>Restrict or inhibit any other visitor from using the Site, including, without limitation, by means of “hacking” or defacing any portion of the Site; </li>
+<li>Use the Site for any unlawful purpose; </li>
+<li>Express or imply that any statements you make are endorsed by us, without our prior written consent; </li>
+<li>Modify, adapt, sublicense, translate, sell, reverse engineer, decompile, or disassemble any portion of the Site; </li>
+<li>Disable, damage, or alter the functioning or appearance of the Site, including the presentation of advertising; </li>
+<li>“Frame” or “mirror” any part of the Site without our prior written authorization; </li>
+<li>Use any robot, spider, site search/retrieval application, or other manual or automatic device or process to download, retrieve, index, “data mine,” “scrape,” “harvest,” or in any way reproduce or circumvent the navigational structure or presentation of the Site or its contents; </li>
+<li>Harvest or collect information about visitors to the Site without their express consent; </li>
+<li>Send unsolicited or unauthorized advertisements, spam, chain letters, etc. to other users of the Site; or </li>
+<li>Transmit any Content which contains software viruses or other harmful computer code, files, or programs. </li>
+</ul>
+<h3 id="modal8">8. Account Registration </h3>
+<p>In order to access some of the products or services of the Site, you will be required to create an account. By creating this account, you agree to the following: </p>
+<ul>
+<li>You may only maintain a single account; </li>
+<li>You may never share your account user name or password or knowingly provide or authorize access to your account; </li>
+<li>You may never use another user’s account without permission; </li>
+<li>When creating your account, you must provide accurate and complete information; </li>
+<li>You are solely responsible for the activity that occurs on your account, and you must keep your account password secure; </li>
+<li>You must notify us immediately of any breach of security or unauthorized use of your account; and </li>
+<li>You will be liable for any use made of your account or password and the losses of Pure Body Innovations or others due to such unauthorized use. We will not be liable for your losses caused by any unauthorized use of your account. </li>
+</ul>
+<p>Pure Body Innovations has the right, in its sole discretion, to cancel your subscription or suspend your access to the Site. </p>
+<h3 id="modal9">9. Automatic Billing and Cancellation Policy </h3>
+<p>Some of Pure Body Innovations’s products and services are provided on a subscription basis. If you purchase a subscription, the subscription will automatically renew at the then-current rate for the subscribed product or service, until you notify us of your decision to terminate your subscription. The most common renewal terms are one-month and twelve-month periods as identified on your itemized receipt. Prior to billing you for the renewal term, Pure Body Innovations will email the address that you have on file for your account about the length and price of the renewal term. </p>
+<p>By allowing the renewal to proceed, you have provided your electronic authorization for future charges against the credit card or PayPal account that you have on file. You further agree that your subscription fee(s) will be billed automatically at the beginning of each renewal period at the then-current rate (plus sale tax, if applicable) to the credit card(s) or PayPal account you have on file. If you have more than one card on file, the first card will be used. If you have more than one credit card on file, and one or more credit cards has expired, we will use the unexpired credit card. </p>
+<p>
+<strong>
+You may cancel your subscription(s) at any time. To cancel your membership, please contact us in writing by email (<a href="#"><span class="__cf_email__" data-cfemail="d6a5a3a6a6b9a4a296a2a3a6bfa2b3b7f8b5b9bb"><span class="__cf_email__" data-cfemail="c4b7b1b4b4abb6b084b0b1b4adb0a1a5eaa7aba9">[email&#160;protected]</span></span></a>) or by mail (Pure Body Innovations – Pure Body Innovations , 30 N Gould St , STE R , Sheridan, WY 82801 or by notifying our Customer Service Department by telephone at <a href="#">1-888-203-7660</a> Monday through Friday during normal business hours. You may also cancel through the Self-Service portal on our Site. Cancellation will take effect no later than 3 business days after we receive your notification.
+</strong>
+</p>
+<h3 id="modal10">10. Refunds </h3>
+<p>Pure Body Innovations’s Premium Services (and sometimes specific offers) have different refund policies, including some services for which there is no refund. Please review the specific terms for each particular service or offer prior to subscribing to that service/offer. By subscribing to a particular service or offer, you agree to be bound by the terms of the applicable return policy. Please contact Customer Service if you have any questions regarding whether you may receive a refund for a particular service or offer. </p>
+<p>For Pure Body Innovations’s Premium Services that are eligible for a refund, refunds are only available to first-time subscribers. If you subscribe to a service that allows a refund, and you choose to cancel your subscription and receive a refund, you will not be entitled to a refund should you choose to re-subscribe to the service. </p>
+<p>Some of Pure Body Innovations’s Premium Services are offered through third-party vendors. In such cases, the vendor’s refund policy will apply and may differ from your service or specific offer. </p>
+<h3 id="modal11">11. Payment Methods </h3>
+<p>All charges are in U.S. Dollars. We accept U.S. issued credit and debit cards from Visa, MasterCard, American Express, and Discover and PayPal. </p>
+<p>When placing an order online with a credit or debit card, you will need: </p>
+<ul class="letters">
+<li>The address the card’s statement is sent to (billing address); </li>
+<li>The card number and expiration date; and </li>
+<li>The 3 or 4 digit code found only on the card (CVV2 code). </li>
+</ul>
+<p>By submitting credit card information or other payment information to us, you represent and agree that: (i) you are fully entitled to use that card or account; (ii) if you choose a subscription-based purchase, that you will pay all payments for your subscriptions by the date due; (iii) all payment information provided is complete and accurate; (iv) you will be responsible for any credit card fees; and (v) that sufficient funds exist to pay us the amount(s) due. </p>
+<p>We and our third party payment service providers may request, and we may receive, updated credit card information from your credit card issuer, such as updated card numbers and expiration date information when your credit card has expired. If such updated information is provided to us and our third-party payment service providers, we will update your account information accordingly, and will use such updated information to process payments for your subscription(s) if you signed up for subscription(s). Your credit card issuer may give you the right to opt out of providing vendors and third-party payment service providers with your updated credit card information. If you wish to opt out of your credit card’s updating service, you should contact your credit card issuer. </p>
+<p>We are not responsible for any fees or charges that your bank or credit card issuer may apply. If your bank or credit card issuer reverses a charge to your credit card, we may bill you directly and seek payment by another method including a mailed statement.</p>
+<h3 id="modal12">12. Social Media </h3>
+<p>This section applies to everyone who interacts with our social media presence, including comment sections, feeds, and other elements of social media presence viewable on Facebook, Instagram, Twitter, YouTube, Google+, LinkedIn, or any of the many other available external third party social media platforms we may utilize (“Social Media Presence”). </p>
+<p>Social media platforms are places of public information exchange, and you should have no expectation of privacy when using them. Specifically, neither these Terms nor our Privacy Statement apply to our Social Media Presence. The sites and platforms that host our Social Media Presence are not controlled by us and therefore have their own privacy policies and terms of use. The comments and opinions expressed by users on social media are theirs alone and do not reflect the opinions of Pure Body Innovations. Comments that some would consider inappropriate or offensive may appear on our Social Media Presence and may remain there until they have been identified by us or called to our attention and we are able to work through the necessary procedures and technical processes to have them removed. If you see an offensive or inappropriate post or comment on our Social Media Presence, you should report it to the operator of the applicable site or platform using the procedures they have established for that purpose. </p>
+<h3 id="modal13">13. Copyright Notice </h3>
+<p>The Site maintains specific contact information provided below, including an e-mail address, for notifications of claimed infringement regarding materials posted to this Site. All notices should be addressed to the contact person specified below (our agent for notice of claimed infringement): </p>
+<p>Notification of Claimed Infringement: </p>
+
+<p>
+Attn: Copyright Agent <br>
+Pure Body Innovations <br/>30 N Gould St <br/>STE R <br/>Sheridan, WY 82801<br/></p>
+<p>
+Phone: <a href="#">1-888-203-7660</a>
+</p>
+<p>
+Email: <a href="#"><span class="__cf_email__" data-cfemail="c5b6b0b5b5aab7b185b1b0b5acb1a0a4eba6aaa8"><span class="__cf_email__" data-cfemail="97e4e2e7e7f8e5e3d7e3e2e7fee3f2f6b9f4f8fa">[email&#160;protected]</span></span></a>
+</p>
+<p>You may contact our agent for notice of claimed infringement specified above with complaints regarding allegedly infringing posted material and we will investigate those complaints. If the posted material is believed in good faith by us to violate any applicable law, we will remove or disable access to any such material, and we will notify the posting party that the material has been blocked or removed. </p>
+<p>In notifying us of alleged copyright infringement, the Digital Millennium Copyright Act requires that you include the following information: (i) description of the copyrighted work that is the subject of claimed infringement; (ii) description of the infringing material and information sufficient to permit us to locate the alleged material; (iii) contact information for you, including your address, telephone number and/or e-mail address; (iv) a statement by you that you have a good faith belief that the material in the manner complained of is not authorized by the copyright owner, or its agent, or by the operation of any law; (v) a statement by you, signed under penalty of perjury, that the information in the notification is accurate and that you have the authority to enforce the copyrights that are claimed to be infringed; and (vi) a physical or electronic signature of the copyright owner or a person authorized to act on the copyright owner’s behalf. Failure to include all of the above-listed information may result in the delay of the processing of your complaint. </p>
+<h3 id="modal14">14. DISCLAIMER OF WARRANTIES </h3>
+<p>EXCEPT WHERE OTHERWISE INAPPLICABLE OR PROHIBITED BY LAW, THE SITE AND ALL CONTENT ARE PROVIDED ON AN “AS IS”, “AS AVAILABLE” BASIS WITHOUT WARRANTIES OF ANY KIND, EITHER EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF TITLE OR IMPLIED WARRANTIES OF MERCHANTABILITY OR FITNESS FOR A PARTICULAR PURPOSE. WE MAKE NO, AND EXPRESSLY DISCLAIM ANY AND ALL, REPRESENTATIONS AND WARRANTIES AS TO THE RELIABILITY, TIMELINESS, QUALITY, SUITABILITY, AVAILABILITY, ACCURACY, AND/OR COMPLETENESS OF ANY INFORMATION ON THIS SITE. WE DO NOT REPRESENT OR WARRANT, AND EXPRESSLY DISCLAIM THAT: (A) THE USE OF THE SITE WILL BE SECURE, TIMELY, UNINTERRUPTED, OR ERROR-FREE, OR OPERATE IN COMBINATION WITH ANY OTHER HARDWARE, SOFTWARE, SYSTEM, OR DATA, (B) THE SITE OR OUR PRODUCTS OR SERVICES WILL MEET YOUR REQUIREMENTS OR EXPECTATIONS, (C) ANY STORED DATA WILL BE ACCURATE OR RELIABLE, (D) THE QUALITY OF ANY PRODUCTS, SERVICES, INFORMATION, OR OTHER MATERIAL PURCHASED OR OBTAINED BY YOU THROUGH THE SITE WILL MEET YOUR REQUIREMENTS OR EXPECTATIONS, (E) ERRORS OR DEFECTS IN THE SITE WILL BE CORRECTED, OR (F) THE SITE OR THE SERVER(S) THAT MAKE THE SITE AVAILABLE ARE FREE OF VIRUSES OR OTHER HARMFUL COMPONENTS. ALL CONDITIONS, REPRESENTATIONS, AND WARRANTIES, WHETHER EXPRESS, IMPLIED, STATUTORY, OR OTHERWISE, INCLUDING, WITHOUT LIMITATION, ANY IMPLIED WARRANTY OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, OR NONINFRINGEMENT OF THIRD PARTY RIGHTS, ARE HEREBY DISCLAIMED TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW. </p>
+<h3 id="modal15">15. DISCLAIMER OF LIABILITIES </h3>
+<p>EXCEPT WHERE OTHERWISE INAPPLICABLE OR PROHIBITED BY LAW, IN NO EVENT SHALL Pure Body Innovations OR ANY OF ITS OFFICERS, DIRECTORS, SHAREHOLDERS, EMPLOYEES, INDEPENDENT CONTRACTORS, TELECOMMUNICATIONS PROVIDERS, AND/OR AGENTS BE LIABLE FOR ANY INDIRECT, SPECIAL, INCIDENTAL, EXEMPLARY, CONSEQUENTIAL, PUNITIVE, OR ANY OTHER DAMAGES, FEES, COSTS, OR CLAIMS ARISING FROM OR RELATED TO THIS AGREEMENT, THE PRIVACY POLICY, THE PRODUCTS OR SERVICES, OR YOUR OR A THIRD PARTY’S USE OR ATTEMPTED USE OF THE SITE OR ANY PRODUCT OR SERVICE, REGARDLESS OF WHETHER Pure Body Innovations HAS HAD NOTICE OF THE POSSIBILITY OF SUCH DAMAGES, FEES, COSTS, OR CLAIMS. THIS INCLUDES, WITHOUT LIMITATION, ANY LOSS OF USE, LOSS OF PROFITS, LOSS OF DATA, LOSS OF GOODWILL, COST OF PROCUREMENT OF SUBSTITUTE SERVICES OR PRODUCTS, OR ANY OTHER INDIRECT, SPECIAL, INCIDENTAL, PUNITIVE, CONSEQUENTIAL, OR OTHER DAMAGES. THIS APPLIES REGARDLESS OF THE MANNER IN WHICH DAMAGES ARE ALLEGEDLY CAUSED, AND ON ANY THEORY OF LIABILITY, WHETHER FOR BREACH OF CONTRACT, TORT (INCLUDING NEGLIGENCE AND STRICT LIABILITY), WARRANTY, OR OTHERWISE. IF, NOTWITHSTANDING THE LIMITATIONS OF LIABILITY SET FORTH ABOVE, Pure Body Innovations IS FOUND LIABLE UNDER ANY THEORY, Pure Body Innovations’S LIABILITY AND YOUR EXCLUSIVE REMEDY WILL BE LIMITED TO USD $500.00. THIS LIMITATION OF LIABILITY SHALL APPLY FOR ALL CLAIMS, REGARDLESS OF WHETHER Pure Body Innovations WAS AWARE OF OR ADVISED IN ADVANCE OF THE POSSIBILITY OF DAMAGES OR SUCH CLAIMS. SOME STATES DO NOT ALLOW THE EXCLUSION OF CERTAIN WARRANTIES, SO SOME OF THE ABOVE EXCLUSIONS MAY NOT APPLY TO YOU AND YOU MAY HAVE ADDITIONAL RIGHTS. </p>
+<p class="bold">WITH REGARDS TO CONTENT RELATING TO HEALTH & WELLNESS ON THE SITE:</p>
+<p>THIS SITE OFFERS HEALTH, WELLNESS, FITNESS AND NUTRITIONAL INFORMATION AND IS DESIGNED FOR EDUCATIONAL PURPOSES ONLY. YOU SHOULD NOT RELY ON THIS INFORMATION AS A SUBSTITUTE FOR, NOR DOES IT REPLACE, PROFESSIONAL MEDICAL ADVICE, DIAGNOSIS, OR TREATMENT. IF YOU HAVE ANY CONCERNS OR QUESTIONS ABOUT YOUR HEALTH, YOU SHOULD ALWAYS CONSULT WITH A PHYSICIAN OR OTHER HEALTH-CARE PROFESSIONAL. DO NOT DISREGARD, AVOID OR DELAY OBTAINING MEDICAL OR HEALTH RELATED ADVICE FROM YOUR HEALTH-CARE PROFESSIONAL BECAUSE OF SOMETHING YOU MAY HAVE READ ON THIS SITE. THE USE OF ANY INFORMATION PROVIDED ON THIS SITE IS SOLELY AT YOUR OWN RISK.</p>
+<p>NOTHING STATED OR POSTED ON THIS SITE OR AVAILABLE THROUGH ANY SERVICES ARE INTENDED TO BE, AND MUST NOT BE TAKEN TO BE, THE PRACTICE OF MEDICAL OR COUNSELING CARE. FOR PURPOSES OF THIS AGREEMENT, THE PRACTICE OF MEDICINE AND COUNSELING INCLUDES, WITHOUT LIMITATION, PSYCHIATRY, PSYCHOLOGY, PSYCHOTHERAPY, OR PROVIDING HEALTH CARE TREATMENT, INSTRUCTIONS, DIAGNOSIS, PROGNOSIS OR ADVICE.</p>
+<h3 id="modal16">16. DISPUTE RESOLUTION BY MANDATORY BINDING ARBITRATION AND CLASS ACTION WAIVER </h3>
+<p>PLEASE READ THIS ARBITRATION PROVISION CAREFULLY TO UNDERSTAND YOUR RIGHTS. EXCEPT WHERE PROHIBITED BY LAW, YOU AGREE THAT ANY CLAIM THAT YOU MAY HAVE IN THE FUTURE MUST BE RESOLVED THROUGH FINAL AND BINDING CONFIDENTIAL ARBITRATION. YOU ACKNOWLEDGE AND AGREE THAT YOU ARE WAIVING THE RIGHT TO A TRIAL BY JURY. THE RIGHTS THAT YOU WOULD HAVE IF YOU WENT TO COURT, SUCH AS DISCOVERY OR THE RIGHT TO APPEAL, MAY BE MORE LIMITED OR MAY NOT EXIST. YOU AGREE THAT YOU MAY ONLY BRING A CLAIM IN YOUR INDIVIDUAL CAPACITY AND NOT AS A PLAINTIFF (LEAD OR OTHERWISE) OR CLASS MEMBER IN ANY PURPORTED CLASS OR REPRESENTATIVE PROCEEDING. YOU FURTHER AGREE THAT THE ARBITRATOR MAY NOT CONSOLIDATE PROCEEDINGS OR CLAIMS OR OTHERWISE PRESIDE OVER ANY FORM OF A REPRESENTATIVE OR CLASS PROCEEDING. </p>
+<p>THERE IS NO JUDGE OR JURY IN ARBITRATION, AND COURT REVIEW OF AN ARBITRATION AWARD IS LIMITED. HOWEVER, AN ARBITRATOR CAN AWARD ON AN INDIVIDUAL BASIS THE SAME DAMAGES AND RELIEF AS A COURT (INCLUDING INJUNCTIVE AND DECLARATORY RELIEF OR STATUTORY DAMAGES), AND MUST FOLLOW THE TERMS OF THESE CONDITIONS OF USE AS A COURT WOULD. </p>
+<p><strong>a. General </strong></p>
+<p>Arbitration is a manner of resolving a “Claim” without filing a lawsuit. “Claim” means any dispute between you, Pure Body Innovations, or any involved third party relating to your account, your use of the Site, your relationship with Pure Body Innovations, these Terms, or the Privacy Policy. This includes any and all claims that relate in any way to your use or attempted use of the products or services, and any act or omission by Pure Body Innovations, or any third party related to your use or attempted use of the products or services. You, Pure Body Innovations, or any involved third party may pursue a Claim. Pure Body Innovations agrees to final and binding confidential arbitration should it have any Claims against you. Likewise, you agree to final and binding confidential arbitration should you have any Claims against Pure Body Innovations. By agreeing to arbitrate, you waive the right to go to court and agree instead to submit any Claims to final and binding confidential arbitration. This arbitration provision sets forth the terms and conditions of our agreement to final and binding confidential arbitration and is governed by and enforceable under the Federal Arbitration Act (the “FAA”), 9 U.S.C. §§ 1-16, as amended. </p>
+<p><strong>b. Exceptions </strong></p>
+<p>Notwithstanding the foregoing, and as an exception to final and binding confidential arbitration, you and Pure Body Innovations both retain the right to pursue, in small claims court, any claim that is within that court’s jurisdiction and proceeds on an individual (non-class) basis, including overdue account matters within the small claims court’s jurisdiction. Pure Body Innovations will not demand arbitration in connection with any individual claim that you properly file and pursue in a small claims court, so long as the claim is and remains pending in that court. The following claims shall not be subject to final and binding arbitration and must be adjudicated only in the state or federal courts located in Florida: (i) an action by Pure Body Innovations relating to the infringement or validity of our proprietary rights, including without limitation, trademarks, service marks, trade dress, copyrights, trade secrets, or patents; or (ii) an action by Pure Body Innovations for temporary, preliminary, or permanent injunctive relief, whether prohibitive or mandatory, or other provisional relief, against you for breach or threatened breach of this Agreement. You expressly agree to refrain from bringing or joining any claims that are excluded from final and binding arbitration pursuant to this subsection “b” in any representative or class-wide capacity, including but not limited to bringing or joining any claims in any class action or any class-wide arbitration. Small claims matters may be filed in any small claims court with personal and subject matter jurisdiction over the parties. For all other matters excluded from final and binding arbitration by this subsection “b,” the parties consent to exclusive jurisdiction and venue in the state and federal courts located in Tampa, Florida, and forever waive any challenge to said courts’ jurisdiction and venue. </p>
+<p><strong>c. Required Pre-Dispute Procedures </strong></p>
+<p>We acknowledge and agree that before initiating any Claim against the other, we agree to first contact the other with a written description of the dispute, which shall include all relevant documents and information, and the proposed resolution. You may send the written description of any dispute you have with us by U.S. Mail to Pure Body Innovations, Attn: Legal Department, 6421 N. Florida Ave, Ste D PMB, Tampa, FL 33604. Pure Body Innovations will contact you by letter at the billing address you provided to us or at the email address you provided to us. You agree to negotiate with Pure Body Innovations or its designated representative in good faith about your problem or dispute. If for some reason the dispute is not resolved within 60 days after receipt of the written dispute, we agree to the dispute resolution provisions below. Notwithstanding the foregoing or any other term of this arbitration agreement, we will have the right to seek injunctive or other equitable relief in state or federal court located in Tampa, Florida to enforce these Terms or prevent an infringement of a third party’s rights or our intellectual property rights, as stated in subsection “b” above. You hereby expressly consent to, and forever waive any challenge to, the exclusive personal jurisdiction and venue of said courts in such actions. </p>
+<p><strong>d. Commencing Arbitration</strong></p>
+<p>You and Pure Body Innovations agree to commence any arbitration proceeding within 1 year after the Claim arises (the 1 year period includes the required pre-dispute procedures set forth above) and that any arbitration proceeding commenced after 1 year shall be forever barred. </p>
+<p><strong>e. Arbitration Location </strong></p>
+<p>If the amount in controversy is $500 or less, then the arbitration may be conducted by telephone or by written submissions. Otherwise, the arbitration shall be conducted in Tampa, Florida unless Pure Body Innovations otherwise agrees to arbitrate in another forum requested by you. </p>
+<p><strong>f. Organization, Rules and the Arbitrator </strong></p>
+<p>We each agree that any and all Claims other than those exempted under subsection “b” above shall be submitted to final and binding confidential arbitration before a single arbitrator of the American Arbitration Association (“AAA”). Either party may commence the arbitration process by submitting a written demand for arbitration with the AAA, and providing a copy to the other party, within the time period set forth in subsection “d” above. The arbitrator shall be selected by agreement of the parties or, if the parties cannot agree, chosen in accordance with Rules of the AAA. The arbitration will be conducted in accordance with the provisions of the AAA’s Commercial Dispute Resolutions Procedures, Supplementary Procedures for Consumer-Related Disputes, in effect at the time of submission of the demand for arbitration. The AAA’S Rules are available at www.adr.org or by calling 1-800-778-7879. The arbitrator shall have the exclusive and sole authority to resolve any dispute relating to the interpretation, construction, validity, applicability, or enforceability of these Terms, the Privacy Policy, and this arbitration provision. The arbitrator shall have the exclusive and sole authority to determine whether any dispute is arbitrable. The arbitrator shall have the exclusive and sole authority to determine whether this arbitration agreement can be enforced against a non-signatory to this agreement and whether a non-signatory to this agreement can enforce this provision against you or Pure Body Innovations. </p>
+<p><strong>g. Fees</strong></p>
+<p>Payment of all filing, administration and arbitrator fees will be governed by the AAA’s Rules. We will reimburse the fees charged by the arbitrator for claims totaling less than $10,000 unless the arbitrator determines the claims are frivolous. Likewise, we will not seek attorneys’ fees and costs in arbitration unless the arbitrator determines the claims are frivolous. In all other respects, the parties shall each pay their own additional fees, costs, and expenses, including, but not limited to, those for any attorneys, experts, documents, and witnesses. </p>
+<p><strong>h. Governing Law and Award</strong></p>
+<p>The arbitrator shall follow the substantive law of the State of Florida without regard to its conflicts of laws principles. Any award rendered shall include a confidential written opinion and shall be final, subject to appeal under the FAA. Judgment on the award rendered by the arbitrator may be entered in any court of competent jurisdiction. </p>
+<p><strong>i. Enforceability </strong></p>
+<p>This provision survives termination of your account or relationship with Pure Body Innovations, bankruptcy, assignment, or transfer. If the class action waiver is deemed unenforceable (i.e., unenforceability would allow arbitration to proceed as a class or representative action), then this entire arbitration provision shall be rendered null and void and shall not apply. If a portion of this arbitration provision (other than the class action waiver) is deemed unenforceable, the remaining portions of this arbitration provision shall remain in full force and effect. </p>
+<p><strong>j. Miscellaneous </strong></p>
+<p>Failure or any delay in enforcing this arbitration provision in connection with any particular Claim will not constitute a waiver of any rights to require arbitration at a later time or in connection with any other Claims except all Claims must be brought within the 1 year limitation period set forth above. This provision is the entire arbitration agreement between you and Pure Body Innovations and shall not be modified except in writing by Pure Body Innovations. </p>
+<p><strong>k. Amendments </strong></p>
+<p>Pure Body Innovations reserves the right to amend this arbitration provision at any time. Your continued use of the Site, purchase of a product or service on or through the Site, or use or attempted use of a Pure Body Innovations product or service, is affirmation of your consent to such changes. Should the changes to this arbitration provision be material, Pure Body Innovations will provide you notice and an opportunity to opt-out. Your continued use of the Site, purchase of a product or service on or through the Site, or use or attempted use of a Pure Body Innovations product or service, is affirmation of your consent to such material changes. </p>
+<p>YOU UNDERSTAND AND AGREE TO HAVE ANY CLAIMS DECIDED INDIVIDUALLY AND ONLY THROUGH BINDING, FINAL, AND CONFIDENTIAL ARBITRATION. YOU HAVE THE RIGHT TO OPT-OUT OF THIS ARBITRATION PROVISION WITHIN THIRTY (30) DAYS FROM THE DATE THAT YOU PURCHASE, USE, OR ATTEMPT TO USE A PRODUCT OR SERVICE PURCHASED ON OR THROUGH THE SITE (WHICHEVER COMES FIRST) BY WRITING TO US AT Pure Body Innovations, ATTN: LEGAL DEPARTMENT, 6421 N. FLORIDA AVE, STE D PMB TAMPA, FL 33604. FOR YOUR OPT-OUT TO BE EFFECTIVE, YOU MUST SUBMIT A SIGNED WRITTEN NOTICE IDENTIFYING ANY PRODUCT OR SERVICE YOU PURCHASED, USED OR ATTEMPTED TO USE WITHIN THE 30 DAYS AND THE DATE YOU FIRST PURCHASED, USED OR ATTEMPTED TO USE THE PRODUCT OR SERVICE. IF MORE THAN THIRTY (30) DAYS HAVE PASSED, YOU ARE NOT ELIGIBLE TO OPT OUT OF THIS PROVISION AND YOU MUST PURSUE YOUR CLAIM THROUGH BINDING ARBITRATION AS SET FORTH IN THIS AGREEMENT. SHOULD EITHER PARTY FILE AN ACTION CONTRARY TO THIS PROVISION, THE OTHER PARTY MAY RECOVER ATTORNEY’S FEES AND COSTS UP TO $1,000.00. </p>
+<h3 id="modal17">17. Indemnification </h3>
+<p>To the fullest extent permitted by law, you agree to indemnify, defend, and hold harmless Pure Body Innovations, its affiliates (including without limitation all affiliated professional entities), subsidiaries, and their directors, officers, employees, contractors, licensors, suppliers, representatives, proprietors, partners, shareholders, servants, principals, agents, predecessors, successors, assigns, accountants, and attorneys from and against any claims, actions, losses, liabilities, damages, expenses, demands, and costs of any kind, including, but not limited to, reasonable attorneys’ fees, arising out of, resulting from, or in any way connected with or related to (1) your breach of these Terms, the documents they incorporate by reference, or the Agreement; (2) your breach of any representations or warranties in this Agreement; or (3) your violation of any law or the rights of a third-party. </p>
+<h3 id="modal18">18. Third-Party Websites and Links </h3>
+<p>Our Site may include materials from third-parties or links to third-party websites. Pure Body Innovations is not liable for any third-party materials or websites. Please review carefully the third-party’s policies and practices and make sure you understand them before you engage in any transaction. Complaints, claims, concerns, or questions regarding third-party products should be directed to the third-party. </p>
+<h3 id="modal19">19. Testimonials, Reviews, and Other Submissions </h3>
+<p>Pure Body Innovations is pleased to hear from users and customers and welcomes your comments regarding our services and products. You agree that any testimonial or product review that you provide Pure Body Innovations is true and accurate in all respects and does not infringe or interfere with the intellectual property rights of any third party. You agree that Pure Body Innovations may use testimonials and/or product/service reviews, in whole or in part, together with the name and city/state/country of the person submitting it. Testimonials may be used for any form of advertising relating to Pure Body Innovations’s products or services, in printed and online media, as Pure Body Innovations determines in its absolute discretion. Testimonials represent the unique experience of the customers submitting the testimonial, and do not necessarily reflect the experience that you may have using our products or services. </p>
+<p>Anything that you submit or post to the Site and/or provide us, including without limitation, photographs, testimonials, ideas, know-how, techniques, questions, reviews, comments, and suggestions (collectively, “Submissions”) is and will be treated as non-confidential and nonproprietary, and we shall have the royalty-free, worldwide, perpetual, irrevocable, and transferable right to use, copy, distribute, display, publish, perform, sell, lease, transmit, adapt, and create derivative works from such Submissions by any means and in any form, and to translate, modify, reverse-engineer, disassemble, or decompile such Submissions. You represent and warrant that you are the owner or have sufficient rights to share the Submissions with us. All Submissions shall automatically become our sole and exclusive property and shall not be returned to you. </p>
+<p>Additionally, Pure Body Innovations reserves the right to correct grammatical and typing errors, to shorten testimonials prior to publication or use, and to review all testimonials prior to publication or use. Pure Body Innovations shall be under no obligation to use any, or any part of, any testimonial or product/service review submitted. If you submit a testimonial, you are confirming that you have read, understood and agree to these Terms. If you disagree with any part of these Terms, do not submit a testimonial. </p>
+<h3 id="modal20">20. Electronic Communications</h3>
+<p>You agree that we may communicate electronically with you and that such communications, as well as notices, disclosures, agreements, and other communications that we provide to you electronically, are equivalent to communications in writing and shall have the same force and effect as if they were in writing and signed by the party sending the communication. </p>
+<h3 id="modal21">21. Assignment </h3>
+<p>You may not assign any of your rights under these Terms, and any such attempt will be null and void. Pure Body Innovations and its affiliates may, in their individual discretion, transfer, without further consent or notification, all contractual rights and obligations pursuant to these Terms if some or all of Pure Body Innovations’s business is transferred to another entity by way of merger, sale of its assets, or otherwise. </p>
+<h3 id="modal22">22. No Waiver</h3>
+<p>No waiver by Pure Body Innovations of any term or condition set forth in these Terms shall be deemed a further or continuing waiver of such term or condition or a waiver of any other term or condition, and any failure by Pure Body Innovations to assert a right or provision under these Terms shall not constitute a waiver of such right or provision. </p>
+<h3 id="modal23">23. No Agency Relationship </h3>
+<p>No joint venture, partnership, employment, or agency relationship exists between you and Pure Body Innovations as a result of your receipt of any Pure Body Innovations product, your use of any Pure Body Innovations service, or use of the Site. </p>
+<h3 id="modal24">24. Severability </h3>
+<p>In the event that any provision of these Terms is determined to be unlawful, void or unenforceable, such provision shall nonetheless be enforceable to the fullest extent permitted by applicable law, and the unenforceable portion shall be deemed to be severed from these Terms. Such determination shall not affect the validity and enforceability of any other remaining provisions. </p>
+<h3 id="modal25">25. Termination </h3>
+<p>In the event that we terminate this Agreement, Sections 1-27, as well as any representations, warranties, and other obligations made or taken by you, shall survive the termination of this Agreement. </p>
+<h3 id="modal26">26. Entire Agreement </h3>
+<p>These Terms, the Agreement, and any policies or operating rules posted by us on the Site or in respect to the Site constitutes the entire agreement and understanding between you and Pure Body Innovations, and supersedes and replaces any prior or contemporaneous agreements. Any ambiguities in the interpretation of these Terms or the Agreement shall not be construed against the drafting party. </p>
+<h3 id="modal27">27. Questions or Additional Information </h3>
+<p>If you have any questions regarding your account, any product or service, or these Terms, please contact our customer support team by phone, mail, and email at the following: </p>
+
+<p>
+Pure Body Innovations <br/>30 N Gould St <br/>STE R <br/>Sheridan, WY 82801<br/></p>
+<p>
+Phone: <a href="#">1-888-203-7660</a>
+</p>
+<p>
+Email: <a href="#"><span class="__cf_email__" data-cfemail="24575154544b5650645051544d5041450a474b49"><span class="__cf_email__" data-cfemail="1764626767786563576362677e6372763974787a">[email&#160;protected]</span></span></a>
+</p>
+<h2 class="center"><a href="#modaltop">Return to Top</a></h2>
+</div>
+</div>
+<div id="privacyOverlay" class="lightbox lity-hide legalWrapper">
+<h1>Privacy Policy</h1>
+<p>Date Effective: October 2020</p>
+<h2>General</h2>
+<p>
+The following Privacy Policy governs the online information collection practices of Pure Body Innovations ("we" or "us").
+Specifically, it outlines the types of information that we gather about you while you are using the website: gettupitea.com (the "Site"), and the ways
+in which we use this information. This Privacy Policy, including our children's privacy statement, does not apply to any information you may provide to us or that we
+may collect offline and/or through other means (for example, at a live event, via telephone, or through the mail).
+</p>
+<p>Please read this Privacy Policy carefully. By visiting and using the Site, you agree that your use of our Site, and any dispute over privacy, is governed by this Privacy Policy. Because the Web is an evolving medium, we may need to change our Privacy Policy at some point in the future, in which case we'll post the changes to this Privacy Policy on this website and update the Effective Date of the policy to reflect the date of the changes. By continuing to use the Site after we post any such changes, you accept the Privacy Policy as modified.</p>
+<h2>How We Collect and Use Information</h2>
+<p>We may collect and store personal or other information that you voluntarily supply to us online while using the Site (e.g., while on the Site or in responding via email to a feature provided on the Site). The Site only contacts individuals who specifically request that we do so or in the event that they have signed up to receive our messaging, attended one of our events, or have purchased one of our products. The Site collects personally identifying information from our users during online registration and online purchasing. Generally, this information includes name and e-mail address for registration or opt-in purposes and name, postal address, and credit card information when registering for our events or purchasing our products. All of this information is provided to us by you.</p>
+<p>We also collect and store information that is generated automatically as you navigate online through the Site. For example, we may collect information about your computer's connection to the Internet, which allows us, among other things, to improve the delivery of our web pages to you and to measure traffic on the Site. We also may use a standard feature found in browser software called a "cookie" to enhance your experience with the Site. Cookies are small files that your web browser places on your hard drive for record-keeping purposes. By showing how and when visitors use the Site, cookies help us deliver advertisements, identify how many unique users visit us, and track user trends and patterns. They also prevent you from having to re-enter your preferences on certain areas of the Site where you may have entered preference information before. The Site also may use web beacons (single-pixel graphic files also known as "transparent GIFs") to access cookies and to count users who visit the Site or open HTML-formatted email messages.</p>
+<p>We use the information we collect from you while you are using the Site in a variety of ways, including using the information to customize features; advertising that appear on the Site; and, making other offers available to you via email, direct mail or otherwise. We also may provide your information to third parties, such as service providers, contractors and third-party publishers and advertisers for a variety of purposes. Unless you inform us in accordance with the process described below, we reserve the right to use, and to disclose to third parties, all of the information collected from and about you while you are using the Site in any way and for any purpose, such as to enable us or a third party to provide you with information about products and services. If you do not wish your information to be used for these purposes, you must send a letter to the Online Privacy Coordinator whose address is listed at the end of this Privacy Policy requesting to be taken off any lists of information that may be used for these purposes or that may be given or sold to third-parties.</p>
+<p>Please keep in mind that whenever you voluntarily make your personal information available for viewing by third parties online - for example on message boards, web logs, through email, or in chat areas - that information can be seen, collected and used by others besides us. We cannot be responsible for any unauthorized third-party use of such information.</p>
+<p>Some of our third-party advertisers and ad servers that place and present advertising on the Site also may collect information from you via cookies, web beacons or similar technologies. These third-party advertisers and ad servers may use the information they collect to help present their advertisements, to help measure and research the advertisements' effectiveness, or for other purposes. The use and collection of your information by these third-party advertisers and ad servers is governed by the relevant third-party's privacy policy and is not covered by our Privacy Policy. Indeed, the privacy policies of these third-party advertisers and ad servers may be different from ours. If you have any concerns about a third party's use of cookies or web beacons or use of your information, you should visit that party's website and review its privacy policy.</p>
+<p>The Site also includes links to other websites and provides access to products and services offered by third parties, whose privacy policies we do not control. When you access another website or purchase third-party products or services through the Site, use of any information you provide is governed by the privacy policy of the operator of the site you are visiting or the provider of such products or services.</p>
+<p>We may also make some content, products and services available through our Site or by emailing messages to you through cooperative relationships with third-party providers, where the brands of our provider partner appear on the Site in connection with such content, products and/or services. We may share with our provider partner any information you provide, or that is collected, in the course of visiting any pages that are made available in cooperation with our provider partner. In some cases, the provider partner may collect information from you directly, in which cases the privacy policy of our provider partner may apply to the provider partner's use of your information. The privacy policy of our provider partners may differ from ours. If you have any questions regarding the privacy policy of one of our provider partners, you should contact the provider partner directly for more information.</p>
+<p>Be aware that we may occasionally release information about our visitors when release is appropriate to comply with law or to protect the rights, property or safety of users of the Site or the public.</p>
+<p>Please also note that as our business grows, we may buy or sell various assets. In the unlikely event that we sell some or all of our assets, or one or more of our websites is acquired by another company, information about our users may be among the transferred assets.</p>
+<h2>Google Analytics</h2>
+<p>We also use Google Analytics Advertiser Features to optimize our business. Advertiser features include:</p>
+<ul>
+<li>Remarketing with Google Analytics</li>
+<li>Google Display Network Impression Reporting</li>
+<li>DoubleClick Platform integrations</li>
+<li>Google Analytics Demographics and Interest Reporting</li>
+</ul>
+<p>By enabling these Google Analytics Display features, we are required to notify our visitors by disclosing the use of these features and that we and third-party vendors use first-party cookies (such as the Google Analytics cookie) or other first-party identifiers, and third-party cookies (such as the DoubleClick cookie) or other third-party identifiers together to gather data about your activities on our Site. Among other uses, this allows us to contact you if you begin to fill out our check-out form but abandon it before completion with an email reminding you to complete your order. The “Remarketing” feature allows us to reach people who previously visited our Site, and match the right audience with the right advertising message.</p>
+<p>You can opt out of Google’s use of cookies by visiting Google’s ad settings and/or you may opt out of a third-party vendor's use of cookies by visiting the <a href="#" target="_blank">Network Advertising Initiative opt-out page</a>.</p>
+<h2>Facebook</h2>
+<p>As advertisers on Facebook and through our Facebook page, we, (not Facebook) may collect content or information from a Facebook user and such information may be used in the same manner specified in this Privacy Policy. You consent to our collection of such information.</p>
+<p>We abide by Facebook’s Data Use Restrictions.</p>
+<ul>
+<li>Any ad data collected, received or derived from our Facebook ad (“Facebook advertising data”) is only shared with someone acting on our behalf, such as our service provider. We are responsible for ensuring that our service providers protect any Facebook advertising data or any other information obtained from us, limit our use of all of that information, and keep it confidential and secure.</li>
+<li>We do not use Facebook advertising data for any purpose (including retargeting, commingling data across multiple advertisers’ campaigns, or allowing piggybacking or redirecting with tags), except on an aggregate and anonymous basis (unless authorized by Facebook) and only to assess the performance and effectiveness of our Facebook advertising campaigns.</li>
+<li>We do not use Facebook advertising data, including the targeting criteria for a Facebook ad, to build, append to, edit, influence, or augment user profiles, including profiles associated with any mobile device identifier or other unique identifier that identifies any particular user, browser, computer or device.</li>
+<li>We do not transfer any Facebook advertising data (including anonymous, aggregate, or derived data) to any ad network, ad exchange, data broker or other advertising or monetization related service.</li>
+</ul>
+<h2>General Data Privacy Regulation (GDPR)</h2>
+<p>The GDPR took effect on May 25, 2018, and is intended to protect the data of European Union (EU) citizens. </p>
+<p>As a company that markets its site, content, products and/or services online we do not specifically target our marketing to the EU or conduct business in or to the EU in any meaningful way. If the data that you provide to us in the course of your use of our site, content, products and/or services is governed by GDPR, we will abide by the relevant portions of the Regulation.</p>
+<p>If you are a resident of the European Economic Area (EEA), or are accessing this site from within the EEA, you may have the right to request: access to, correction of, deletion of; portability of; and restriction or objection to processing, of your personal data, from us. This includes the “right to be forgotten.”</p>
+<p>
+To make any of these requests, please contact our GDPR contact: <a href="#"><span class="__cf_email__" data-cfemail="51222421213e232511252421382534307f323e3c"><span class="__cf_email__" data-cfemail="43303633332c3137033736332a3726226d202c2e">[email&#160;protected]</span></span></a>
+</p>
+<h2>California Consumer Privacy Act (CCPA)</h2>
+<p>The CCPA took effect on January 1, 2020, and is intended to protect the personal information of California residents.</p>
+<p>The CCPA has certain threshold requirements which a company must meet in order to be required to comply with its provisions. Upon information and belief, our company does not meet those thresholds. In the event of a change in our status, and if the data that you provide in the course of your use of our site, content, products and/or services is governed by CCPA, we will abide by the relevant portions of the Act.</p>
+<p>If you are a resident of the state of California, you may have the right to: request disclosure of the personal information we have collected about you and the types of third parties with whom it has been shared; request a portable copy of your information; opt out from marketing messages or the sale of your information to third parties; and request deletion of your personal information.</p>
+<p>
+To make these requests, please contact our CCPA contact at:
+<a href="#"><span class="__cf_email__" data-cfemail="384b4d4848574a4c784c4d48514c5d59165b5755"><span class="__cf_email__" data-cfemail="14676164647b6660546061647d6071753a777b79">[email&#160;protected]</span></span></a>
+</p>
+<h2>Children's Privacy Statement</h2>
+<p>This children's privacy statement explains our practices with respect to the online collection and use of personal information from children under the age of thirteen, and provides important information regarding their rights under federal law with respect to such information.</p>
+<ul>
+<li>This Site is not directed to children under the age of thirteen and we do NOT knowingly collect personally identifiable information from children under the age of thirteen as part of the Site. We screen users who wish to provide personal information in order to prevent users under the age of thirteen from providing such information. If we become aware that we have inadvertently received personally identifiable information from a user under the age of thirteen as part of the Site, we will delete such information from our records. If we change our practices in the future, we will obtain prior, verifiable parental consent before collecting any personally identifiable information from children under the age of thirteen as part of the Site. </li>
+<li>Because we do not collect any personally identifiable information from children under the age of thirteen as part of the Site, we also do NOT knowingly distribute such information to third parties. </li>
+<li>We do NOT knowingly allow children under the age of thirteen to publicly post or otherwise distribute personally identifiable contact information through the Site. </li>
+<li>Because we do not collect any personally identifiable information from children under the age of thirteen as part of the Site, we do NOT condition the participation of a child under thirteen in the Site's online activities on providing personally identifiable information. </li>
+</ul>
+<h2>How do we store your information?</h2>
+<p>Your information is stored at the list server that delivers the Site content and messaging. Your information can only be accessed by those who help manage those lists in order to deliver e-mail to those who would like to receive the Site material.</p>
+<p>All of the messaging or emails that are sent to you by the Site include an unsubscribe link in them. You can remove yourself at any time from our mailing list by clicking on the unsubscribe link that can be found in every communicaiton that we send you.</p>
+<h2>Disclaimer</h2>
+<p>This policy may be changed at any time at our discretion. If we should update this policy, we will post the updates to this page on our Website.</p>
+<p>
+If you have any questions or concerns regarding our privacy policy please direct them to:
+<a href="#"><span class="__cf_email__" data-cfemail="1764626767786563576362677e6372763974787a"><span class="__cf_email__" data-cfemail="a6d5d3d6d6c9d4d2e6d2d3d6cfd2c3c788c5c9cb">[email&#160;protected]</span></span></a>
+</p>
+<h2>Contact Information</h2>
+<p>
+Pure Body Innovations <br/>30 N Gould St <br/>STE R <br/>Sheridan, WY 82801<br/></p>
+<p><a href="#">1-888-203-7660</a></p>
+<p><a href="#"><span class="__cf_email__" data-cfemail="4d3e383d3d223f390d39383d2439282c632e2220"><span class="__cf_email__" data-cfemail="c5b6b0b5b5aab7b185b1b0b5acb1a0a4eba6aaa8">[email&#160;protected]</span></span></a></p>
+<p>
+If you are a media buyer or potential traffic partner, you can send an inquiry to
+<a href="#"><span class="__cf_email__" data-cfemail="4f3c3a3f3f203d3b0f3b3a3f263b2a2e612c2022"><span class="__cf_email__" data-cfemail="5c2f292c2c332e281c28292c3528393d723f3331">[email&#160;protected]</span></span></a>
+</p>
+</div>
+<div id="supportOverlay" class="lightbox lity-hide legalWrapper">
+<h1>Contact Info</h1>
+<h2>For Order Support...</h2>
+<p>Please contact ClickBank <a href="#" target="_blank">HERE</a></p>
+<h2>For Product Support...</h2>
+<p>
+<strong>Mailing Address</strong><br>
+Pure Body Innovations <br/>30 N Gould St <br/>STE R <br/>Sheridan, WY 82801<br/></p>
+<h2>Help & Support</h2>
+<p><strong>Toll Free:</strong> <a href="#">1-888-203-7660</a></p>
+<p><strong>Email:</strong> <a href="#"><span class="__cf_email__" data-cfemail="6d1e181d1d021f192d19181d0419080c430e0200"><span class="__cf_email__" data-cfemail="21525451514e535561555451485544400f424e4c">[email&#160;protected]</span></span></a></p>
+<h2>Support Hours</h2>
+<table>
+<tr><td>Monday</td><td>8AM-8PM EST</td>
+<tr><td>Tuesday</td><td>8AM-8PM EST</td>
+<tr><td>Wednesday</td><td>8AM-8PM EST</td>
+<tr><td>Thursday</td><td>8AM-8PM EST</td>
+<tr><td>Friday</td><td>8AM-8PM EST</td>
+<tr><td>Saturday</td><td>8AM-8PM EST</td>
+<tr><td>Sunday</td><td>8AM-8PM EST</td>
+</table>
+</div>
+<div id="refundsOverlay" class="lightbox lity-hide legalWrapper">
+<div class="legalWrapper">
+<h1>Refunds</h1>
+<h2>How To Initiate A Refund</h2>
+<p>If by any chance, you decide that one of our products are not for you, you can easily request your money back by sending an email or calling our our Customer Support Team.</p>
+<h2>For Product Support...</h2>
+<p>
+<strong>Mailing Address</strong><br>
+Pure Body Innovations <br/>30 N Gould St <br/>STE R <br/>Sheridan, WY 82801<br/> </p>
+<p><strong>Toll Free:</strong> <a href="#">1-888-203-7660</a></p>
+<p><strong>Email:</strong> <a href="#"><span class="__cf_email__" data-cfemail="95e6e0e5e5fae7e1d5e1e0e5fce1f0f4bbf6faf8"><span class="__cf_email__" data-cfemail="54272124243b2620142021243d2031357a373b39">[email&#160;protected]</span></span></a></p>
+</div></div>
+<script data-cfasync="false" src="https://gettupitea.com/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+$('.termsLink').click(function(e) {
+        e.preventDefault();
+        lightbox('#termsOverlay');
+});
+
+$('.privacyLink').click(function(e) {
+        e.preventDefault();
+        lightbox('#privacyOverlay');
+});
+
+$('.supportLink').click(function(e) {
+        e.preventDefault();
+        lightbox('#supportOverlay');
+});
+
+$('.refundsLink').click(function(e) {
+        e.preventDefault();
+        lightbox('#refundsOverlay');
+});
+</script>
+
+<div style="display:none;"></div>
+</div>
+<script>
+$(document).ready(function() {
+    $.post("https://gettupitea.com/ajax/click/import", {
+        'pageType' : "leadPage",
+        'URI' : 'https://gettupitea.com%2FTSL?affId=0&c1=&c2=&c3='
+    }, function(data) {
+        var node = document.createElement("DIV");
+        node.innerHTML = data.pixel;
+        document.body.appendChild(node);
+    });
+}); 
+</script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015" integrity="sha512-ZpsOmlRQV6y907TI0dKBHq9Md29nnaEIPlkf84rnaERnq6zvWvPUqr2ft8M1aS28oN72PdrCzSjY4U6VaAw1EQ==" data-cf-beacon='{"version":"2024.11.0","token":"def18dfd2a8543e9a180379686eabce8","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>
